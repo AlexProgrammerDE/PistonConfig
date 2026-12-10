@@ -35,6 +35,14 @@
         "github-actions"
       ],
       "commitMessageTopic": "GitHub Action {{depName}}"
+    },
+    {
+      "description": "OpenRewrite Gradle plugin 7.40.0 and 7.41.0 depend on rewrite-bom 8.91.0, which is not published to Maven Central",
+      "matchPackageNames": [
+        "org.openrewrite.rewrite",
+        "org.openrewrite.rewrite:org.openrewrite.rewrite.gradle.plugin"
+      ],
+      "allowedVersions": "<7.40.0"
     }
   ]
 }
